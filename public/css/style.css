@@ -1,0 +1,23 @@
+body{
+ font-family: "Plus Jakarta Sans", sans-serif !important;
+ display: flex;
+ flex-direction: column;
+ min-height: 100vh;
+}
+
+.container{
+    flex:1;
+}
+
+/* navbar */
+.dropdown-toggle .fa-chevron-down {
+  transition: transform 0.6s ease;
+  color: gray;
+
+}
+.dropdown-toggle[aria-expanded="true"] .fa-chevron-down {
+  transform: rotate(180deg);
+}
+.dropdown-toggle::after {
+  display: none !important;
+}

@@ -1,0 +1,27 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE files
+.vscode/
+.idea/
+*.suo
+*.swp
+
+# Build / compiled files
+build/
+dist/
+*.class
+*.exe
+*.o
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Environment / config files
+.env
+config/*.json
+
+# Ignore package-lock if you want (optional)
+# package-lock.json
